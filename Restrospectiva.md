@@ -1,0 +1,30 @@
+Contexto general:
+El proyecto se trata de crear una página web para imagenología de un hospital, tiene que ser funcional para 3 usuarios de distinto nivel (paciente, medico y admin). El semestre pasado no se logró crear un prototipo funcional, falta frontend y gran conexión a base de datos.
+Ahora realizaremos un análisis general al proyecto, basandonos en las tablas de Alphas.
+
+Evaluación de los Alphas:
+
+- Stakeholders: 3/6 No hubo mucha participación por parte de los representativos. Si bien el feedback fue recibido y mejorado de manera rápida, no se cumplieron los requisitos mínimos para los stakeholders.
+
+- Oportunity: 4/6 Solución centrada y estable, creación de la página de buena forma, lamentablemente la solución no vale la pena ser producida.
+- Software System: 3/6 Los niveles de defecto no fueron suficientemente buenos, no hubo testeos.
+
+- Work: 3/6 No hubo progreso monitoreado, no hubo trabajo constante y el desarrollo fue escaso.
+
+- Way of working: 1/6 Hubo muy poca participación de integrantes, solo se desarrolló a través de una persona.
+
+- Team: 1/5 Igual que antes, no hubo comunicación alguna con el resto de los integrantes. Por lo tanto, no hubo ni buena forma de trabajo ni equipo alguno.
+
+- Requirements: 4/6 Faltó el testeo y en la parte 3/6 faltó en que todo el equipo debía saber que entregar.
+
+
+
+Nuestro equipo eligió los Alphas de Team y Software System.
+
+- Team: Lo que se debe hacer es partir definiendo ciertos roles para el desarrollo constante del proyecto, que exista una constante comunicación. Además, definiremos horarios para el desarrollo estable, corrección de errores, entre otros.
+- Way of working: Trabajaremos juntos todo el tiempo, para que exista una mayor participación y motivación. En los espacios de desarrollo, se evaluará un constante mantenimiento.
+
+
+
+En la siguiente tabla se pueden observar los riesgos, estos se encuentran ordenados según la ocurrencia y el impacto sobre el proyecto.
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-02/assets/84542201/4846c03b-dc14-4643-9848-329d81805119)
