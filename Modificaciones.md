@@ -1,0 +1,1 @@
+En esta sección anotaremos todos los cambios realizados respecto al reposotorio anterior.
