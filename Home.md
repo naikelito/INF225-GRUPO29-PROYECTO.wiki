@@ -9,6 +9,6 @@ Nuestros objetivos para este proyecto son:
 
 nuestros criterios de éxito son:
 
--el sistema permite una gestión efectiva de horarios
--Los horarios de imagenología no tienen conflicto entre si y asegura una buena distribución del personal
--El personal es capaz de generar informes diarios y enviarlos de forma efectiva
+- El sistema permite una gestión efectiva de horarios
+- Los horarios de imagenología no tienen conflicto entre si y asegura una buena distribución del personal
+- El personal es capaz de generar informes diarios y enviarlos de forma efectiva
