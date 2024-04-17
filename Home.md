@@ -6,3 +6,9 @@ Nuestros objetivos para este proyecto son:
 - Crear un horario de imagenología el cual respete los horarios de todos los/as trabajadores/as
 - Crear distintas paginas para los 4 tipos de exámenes en imagenología (Resonancia, Tomografías, Ecografías y Rayos X)
 - Que las TENS puedan generar y enviar un informe diario a la secretaria, para luego ser enviados al jefe.
+
+nuestros criterios de éxito son:
+
+-el sistema permite una gestión efectiva de horarios
+-Los horarios de imagenología no tienen conflicto entre si y asegura una buena distribución del personal
+-El personal es capaz de generar informes diarios y enviarlos de forma efectiva
