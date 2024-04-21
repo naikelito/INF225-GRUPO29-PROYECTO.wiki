@@ -1,8 +1,8 @@
 Actores relevantes, rol en el software y su interacción con el software:
 
 ## Jefe de Unidad (PERSONAL ADMINISTRATIVO):
-Debe ingresar con cuenta Administrativa al software.
-ROl: Administrativo
+Debe ingresar con cuenta Administrativa al software.  
+ROl: Administrativo   
 Puede gestionar citas y horarios, verificar la disponibilidad del personal, generar informes estadísticos para evaluar la eficiencia operativa y tomar decisiones informadas basadas en los datos proporcionados por el sistema. Esto le permite optimizar la programación, coordinar el equipo y garantizar una atención eficiente a los pacientes.
 
 ## La Secretaria de Unidad
