@@ -13,7 +13,7 @@ Rol: Tecnólogo
 Accede a la intefaz del software para la gestión de exámenes y registros de pacientes. Donde puede visualizar la agenda de exámenes programados, registrar los resultados de los exámenes realizados y recibir notificaciones sobre cambios en los horarios de citas.
 
 ## TENS de Unidad
-ROL: TENS
+ROL: TENS  
 Accede a la interfaz del software para agendar horas y registrar los datos del paciente correctamente.
 
 ## Médico Radiólogo Unidad  
