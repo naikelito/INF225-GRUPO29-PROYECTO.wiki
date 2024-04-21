@@ -5,8 +5,12 @@ Ahora realizaremos un análisis general al proyecto, basandonos en las tablas de
 Evaluación de los Alphas:
 
 - Stakeholders: 3/6 No hubo mucha participación por parte de los representativos. Si bien el feedback fue recibido y mejorado de manera rápida, no se cumplieron los requisitos mínimos para los stakeholders.
+![stakeholders](https://github.com/naikelito/INF225-GRUPO29-PROYECTO/assets/84542201/761ec071-84b0-4c06-8f0f-ed124b8800b3)
+
 
 - Oportunity: 4/6 Solución centrada y estable, creación de la página de buena forma, lamentablemente la solución no vale la pena ser producida.
+![image](https://github.com/naikelito/INF225-GRUPO29-PROYECTO/assets/84542201/09d96d9a-2e13-40fb-a8b6-2bb7d4284619)
+
 - Software System: 3/6 Los niveles de defecto no fueron suficientemente buenos, no hubo testeos.
 
 - Work: 3/6 No hubo progreso monitoreado, no hubo trabajo constante y el desarrollo fue escaso.
